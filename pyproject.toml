@@ -1,0 +1,20 @@
+[project]
+name = "machine-learning-zoomcamp-hw06"
+version = "0.1.0"
+description = "Machine Learning Zoomcamp 2025 · Homework 6"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.4",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+    "scikit-learn>=1.7.2",
+    "tqdm>=4.67.1",
+    "xgboost>=3.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
